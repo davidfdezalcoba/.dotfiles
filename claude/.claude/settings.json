@@ -36,7 +36,7 @@
       "Bash(git revert *)",
       "Bash(git switch *)",
       "Bash(git checkout *)",
-      "Bash(git tag *)",
+      "Bash(git tag *)"
     ],
     "deny": [
       "Bash(git reset *)",
