@@ -24,17 +24,10 @@
       "Bash(npx *)",
       "Bash(pnpm *)",
       "Bash(yarn *)",
-      "Bash(bun *)"
-    ],
-    "deny": [
-      "Bash(git push *)",
-      "Bash(git reset *)",
-      "Bash(git rebase *)",
-      "Bash(git merge *)",
-      "Bash(git clean *)",
-      "Bash(git commit --amend *)"
-    ],
-    "ask": [
+      "Bash(bun *)",
+      "Bash(git push origin *)",
+      "Bash(git push -u origin *)",
+      "Bash(git push --set-upstream origin *)",
       "Bash(git add -A)",
       "Bash(git add --all)",
       "Bash(git add .)",
@@ -44,6 +37,29 @@
       "Bash(git switch *)",
       "Bash(git checkout *)",
       "Bash(git tag *)",
+    ],
+    "deny": [
+      "Bash(git reset *)",
+      "Bash(git rebase *)",
+      "Bash(git merge *)",
+      "Bash(git clean *)",
+      "Bash(git commit --amend *)",
+      "Bash(git push *--force*)",
+      "Bash(git push * -f *)",
+      "Bash(git push * -f)",
+      "Bash(git push *--delete*)",
+      "Bash(git push *--mirror*)",
+      "Bash(git push *--all*)",
+      "Bash(git push * main)",
+      "Bash(git push * main *)",
+      "Bash(git push *:main)",
+      "Bash(git push *:main *)",
+      "Bash(git push * develop)",
+      "Bash(git push * develop *)",
+      "Bash(git push *:develop)",
+      "Bash(git push *:develop *)"
+    ],
+    "ask": [
       "Bash(terraform apply *)"
     ],
     "defaultMode": "default"
